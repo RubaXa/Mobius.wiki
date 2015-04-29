@@ -13,7 +13,7 @@ void handleEvent(int id) {
   switch (id) {
     case Sensor::Ultrasonic::DISTANCE:
       if (!btn->pressed) {
-        indicator->setValue(1 - min(ultrasonic->value/20, 1)); // >= 20cm all LEDs are off
+        ledBar->setValue(1 - min(ultrasonic->value/20, 1)); // >= 20cm all LEDs are off
       }
       break;
   }
