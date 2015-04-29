@@ -24,7 +24,6 @@ void setup() {
   ultrasonic->bind(Sensor::Ultrasonic::DISTANCE, &handleEvent);
 }
 
-
 void loop() {
   Mobius::stip();
 }
